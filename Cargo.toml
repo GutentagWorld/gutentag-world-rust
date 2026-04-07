@@ -1,0 +1,13 @@
+[package]
+name = "gutentag-world"
+version = "0.1.0"
+edition = "2021"
+description = "Gutentag, World!"
+
+[lib]
+name = "gutentag_world"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gutentag-world"
+path = "src/main.rs"
